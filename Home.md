@@ -5,4 +5,4 @@ Table of contents:
 
 1. Compilation prerequisites: https://github.com/pawelos13/APOProject/wiki/Compilation-prerequisites
 2. 
-3. 
+3. APO development: https://github.com/pawelos13/APOProject/wiki/APO-development
